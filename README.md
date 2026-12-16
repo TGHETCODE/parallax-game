@@ -2,7 +2,8 @@
 
 Sci-fi narrative puzzle game. You wake in a broken research base in 2189. Two worlds overlap. ECHO, the base AI, guides you. Every choice changes trust, memory and the ending you reach.
 
-- **Play:** https://parallax.is-a.dev/ (also https://tghetcode.github.io/parallax-game/)
+- **Play:** https://tghetcode.github.io/parallax-game/
+- **Short domain (pending approval):** https://parallax.is-a.dev/
 - **Genre:** Sci-fi adventure, 2D puzzle, branching story
 - **Platform:** Browser, keyboard only
 - **Length:** 15–25 minutes
