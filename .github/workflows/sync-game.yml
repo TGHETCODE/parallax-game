@@ -17,7 +17,7 @@ jobs:
 
       - name: Fetch latest single-file build
         run: |
-          curl -fsSL https://raw.githubusercontent.com/TGHETCODE/paralax-4.4/main/PARALLAX_V4.html -o index.html
+          curl -fsSL https://raw.githubusercontent.com/TGHETCODE/paralax-4.4/main/PARALLAX_V4.9.html -o index.html
 
       - name: Commit index.html if changed
         run: |
